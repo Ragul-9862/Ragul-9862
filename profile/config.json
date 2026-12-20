@@ -1,0 +1,67 @@
+{
+  "username": "Ragul-9862",
+  "name": "RAGUL M",
+  "role": "Full Stack MERN Developer building modern web applications and collaborative EdTech platforms",
+  "tagline": "Full Stack Developer | React | Node.js | TypeScript | Building Real-World Products",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "photo": "assets/profile.png",
+  "about": [
+    { "message": "🚀 Building B-BookEditor — an advanced collaborative educational document editor.", "when": "today" },
+    { "message": "📚 Exploring advanced React, TypeScript, system architecture and GenAI development.", "when": "this week" },
+    { "message": "⚡ Improving full-stack applications with scalable APIs, real-time collaboration and modern UI.", "when": "last month" },
+    { "message": "🌱 Started my development journey with a passion for building useful digital products.", "when": "day one" }
+  ],
+  "stack": [
+    "JavaScript", "TypeScript", "React", "Next.js",
+    "Node.js", "Express.js", "MongoDB", "PostgreSQL",
+    "Redux Toolkit", "Tailwind CSS", "Bootstrap", "Firebase",
+    "Supabase", "Prisma", "Socket.IO", "Git"
+  ],
+  "projects": [
+    {
+      "name": "B-BookEditor",
+      "url": "https://github.com/Ragul-9862?tab=repositories",
+      "description": "Advanced educational document editor with collaboration and document workflows.",
+      "language": "TypeScript",
+      "tags": ["React", "TypeScript", "Real-time Collaboration"]
+    },
+    {
+      "name": "Intelligent Document Assistant",
+      "url": "https://github.com/Ragul-9862?tab=repositories",
+      "description": "AI-powered document assistant using RAG and LLMs.",
+      "language": "Python",
+      "tags": ["Python", "FastAPI", "RAG"]
+    },
+    {
+      "name": "Crave Club",
+      "url": "https://github.com/Ragul-9862?tab=repositories",
+      "description": "Premium cafe loyalty and rewards management platform.",
+      "language": "JavaScript",
+      "tags": ["React", "Node.js", "MongoDB"]
+    },
+    {
+      "name": "Gym Attendance System",
+      "url": "https://github.com/Ragul-9862?tab=repositories",
+      "description": "QR-based gym attendance and member tracking application.",
+      "language": "JavaScript",
+      "tags": ["React", "QR Code", "Node.js"]
+    }
+  ],
+  "links": [
+    { "id": "github", "label": "GitHub", "url": "https://github.com/Ragul-9862" },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ragul-ragul24/" },
+    { "id": "mail", "label": "Email", "url": "mailto:ragulragul9862@gmail.com" },
+    { "id": "globe", "label": "Portfolio", "url": "https://portfolio-ragulm24.netlify.app/" },
+    { "id": "instagram", "label": "Instagram", "url": "ADD_INSTAGRAM_URL" }
+  ],
+  "palette": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
